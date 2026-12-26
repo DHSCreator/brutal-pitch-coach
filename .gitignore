@@ -221,3 +221,11 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project secrets & local SQLite
+.env.*
+!.env.example
+backend/data/
+*.db
+*.db-wal
+*.db-shm
